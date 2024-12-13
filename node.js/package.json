@@ -1,7 +1,6 @@
-
 {
-  "scripts":{
-    "start": "NODE_ENV=staging nodemon Raw_Node_Api_v2/index",
+  "scripts": {
+    "start": "node init && NODE_ENV=staging nodemon Raw_Node_Api_v2/index",
     "production": "NODE_ENV=production nodemon Raw_Node_Api_v2/index"
   },
   "dependencies": {
